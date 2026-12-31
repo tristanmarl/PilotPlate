@@ -1,5 +1,7 @@
 # TimeFirst Pilot
 
+> **This repository has moved.** TimeFirst Pilot is now developed together with TimeFirst in [tristanmarl/TimeFirst](https://github.com/tristanmarl/TimeFirst/tree/main/pilot), with its full history. Please report problems and ideas [there](https://github.com/tristanmarl/TimeFirst/issues). What is here stays at version 1.10.0.
+
 **[Get TimeFirst Pilot in the Connect IQ Store](https://apps.garmin.com/apps/d36d8b24-5ac0-4bb8-b1a5-460f82a2c362)**, free. Prefer digits? TimeFirst is the digital version: [GitHub](https://github.com/tristanmarl/TimeFirst), [Connect IQ Store](https://apps.garmin.com/apps/4403927e-a1c0-4e17-82db-af7fac582542).
 
 <p align="center"><img src="docs/makes-way.gif" width="480" alt="The fields and the date move out of the way of the hands"></p>
